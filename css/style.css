@@ -97,33 +97,17 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 .fv-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
 .fv-points{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 
-/* ---------- 区切りの帯（動きのある3案：パネルで切替。A が初期表示） ---------- */
-.band{display:none;overflow:hidden}
-:root:not(.band-b):not(.band-c) .band-slot{display:block}
-.band-b .band-rise{display:block}
-.band-c .band-shift{display:block}
-/* A 言葉：黒いピルの中の言葉が下から入れ替わる */
-.band-slot{padding:88px 0 24px;text-align:center}
-.band-slot p{font-size:clamp(26px,3vw,40px);font-weight:700;line-height:1.9;letter-spacing:.04em}
-.slot{position:relative;display:inline-block;vertical-align:middle;height:1.6em;margin:0 .25em;background:var(--ink);color:#fff;border-radius:999px;overflow:hidden;transition:width .6s cubic-bezier(.6,0,.2,1);top:-.08em}
-.slot span{position:absolute;left:0;top:0;padding:0 .6em;line-height:1.6em;white-space:nowrap;transition:transform .6s cubic-bezier(.6,0,.2,1),opacity .6s}
-.slot span.in{transform:translateY(100%);opacity:0}
-.slot span.out{transform:translateY(-100%);opacity:0}
-/* B 立ち上がる：画面に入ると英字が1文字ずつ下から立ち上がる */
+/* ---------- 区切りの帯（12/07 B案で確定）：縁取り線の英字が、画面に入ると1文字ずつ下から立ち上がる ---------- */
+.band{overflow:hidden}
 .band-rise{padding:88px 0 16px;text-align:center}
-.rise-en{font-family:var(--en);font-weight:700;font-size:clamp(30px,8.4vw,128px);line-height:1;letter-spacing:.02em;white-space:nowrap}
-.rise-en span{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+.rise-en{font-family:var(--en);font-weight:700;font-size:clamp(30px,8.4vw,128px);line-height:1;letter-spacing:.02em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px #c8c8c8}
+.rise-en span{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 2px .06em;margin:0 -2px}
 .rise-en b{display:inline-block;font-weight:inherit;transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.7,.1,1);transition-delay:calc(var(--i) * 40ms)}
 .rise-en .sp{display:inline-block;width:.3em}
 .band-rise.on .rise-en b{transform:none}
 .rise-jp{margin-top:18px;font-size:14px;letter-spacing:.2em;color:var(--gray);opacity:0;transition:opacity .8s .6s}
 .band-rise.on .rise-jp{opacity:1}
 @media (prefers-reduced-motion:reduce){.rise-en b{transform:none}.rise-jp{opacity:1}}
-/* C 左右：スクロールに合わせて2段が逆向きに動く */
-.band-shift{padding:72px 0 8px}
-.band-shift .row{white-space:nowrap;will-change:transform}
-.band-shift .r1{font-family:var(--en);font-weight:700;font-size:clamp(56px,8vw,120px);line-height:1.1;letter-spacing:.02em;color:var(--ink)}
-.band-shift .r2{font-size:clamp(22px,2.6vw,36px);font-weight:700;line-height:1.6;color:#bdbdbd;margin-top:8px;transform:translateX(-30%)}
 
 /* ---------- ② 新着情報 ---------- */
 .news{padding:72px 0 40px}
@@ -484,11 +468,8 @@ body.show-anno .anno{display:block}
   .fv h1{font-size:26px}
   .fv .lead{font-size:14px}
   .fv-actions .btn{flex:1 1 100%}
-  .band-slot{padding:56px 0 8px}
-  .band-slot p{font-size:21px}
   .band-rise{padding:56px 0 8px}
   .rise-jp{font-size:12px;margin-top:12px}
-  .band-shift{padding:48px 0 0}
   .news{padding:48px 0 24px}
   .news-list a{grid-template-columns:auto 1fr;gap:6px 12px;padding:18px 4px}
   .news-list .t{grid-column:1 / -1}
