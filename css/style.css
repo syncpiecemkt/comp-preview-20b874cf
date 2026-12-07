@@ -139,6 +139,7 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 .s-a .search-box{grid-template-columns:1fr 1fr;grid-template-areas:"photo txt" "photo side"}
 .s-a .search-txt{padding-bottom:0}
 .s-a .search-side{justify-content:flex-start;padding-top:36px}
+/* B・C は 12/07 に A で仮確定したため未使用（戻す可能性があるので残している。HTMLの #search の class を s-b / s-c にすると切り替わる） */
 /* B：写真を上に横長で */
 .s-b .search-box{grid-template-columns:1.1fr 1fr;grid-template-areas:"photo photo" "txt side"}
 .s-b .search-photo{min-height:320px}
@@ -394,20 +395,6 @@ footer .btn:hover{background:#fff;color:var(--ink)}
 .sub-cta .tel b{font-family:var(--en);font-size:26px;letter-spacing:.04em}
 .sub-cta .tel span{font-size:12px;color:#aaa;width:100%;text-align:center;line-height:1}
 
-/* ---------- 打ち合わせ用（注釈・パネル） ---------- */
-.anno{display:none;position:absolute;z-index:45;background:#e5484d;color:#fff;font:700 11px/1.5 var(--sans);letter-spacing:0;padding:6px 10px;max-width:300px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.2);text-align:left;writing-mode:horizontal-tb;white-space:normal}
-.anno::before{content:attr(data-n);display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#fff;color:#e5484d;margin-right:6px;font-size:10px}
-body.show-anno .anno{display:block}
-.comp-panel{position:fixed;right:16px;bottom:16px;z-index:100;background:#fff;border:1px solid #e5c2c3;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px 14px;font:12px/1.4 var(--sans);letter-spacing:0;width:240px}
-.comp-panel .ttl{font-weight:700;color:#e5484d;display:flex;justify-content:space-between;align-items:center}
-.comp-panel .ttl button{background:none;border:none;color:#999;cursor:pointer;font-size:14px}
-.comp-panel .row{margin-top:10px}
-.comp-panel .row span{display:block;color:#555;margin-bottom:4px;font-weight:500}
-.seg{display:flex;gap:4px}
-.seg button{flex:1;border:1px solid #ddd;background:#fafafa;padding:6px 0;border-radius:6px;cursor:pointer;font:inherit}
-.seg button.on{background:#e5484d;border-color:#e5484d;color:#fff;font-weight:700}
-.comp-panel.min .row{display:none}
-.comp-panel.min{width:auto}
 
 /* =========================================================
    レスポンシブ
@@ -537,5 +524,4 @@ body.show-anno .anno{display:block}
   .sub-cta-in{padding:40px 24px;margin-top:64px;border-radius:var(--r-s)}
   .sub-cta h2{font-size:23px}
   .sub-cta-btns{min-width:0}
-  .comp-panel{width:200px;right:8px;bottom:72px}
 }
