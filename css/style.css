@@ -130,6 +130,11 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 .search-txt p{margin-top:16px;color:var(--gray);font-size:14.5px}
 .search-txt .btn{margin-top:32px}
 .search-txt .s-note{margin-top:14px;font-size:12.5px}
+.search-txt .s-note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+/* 不動産連合隊のページ公開までの「準備中」表示（押せない） */
+.btn-soon{background:var(--soft);border-color:var(--line);color:var(--gray);cursor:default;padding-right:12px}
+.btn-soon:hover{background:var(--soft);color:var(--gray)}
+.btn-soon em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.08em;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink)}
 .search-side{grid-area:side;padding:56px;display:flex;flex-direction:column;justify-content:center;gap:16px}
 .search-side .lbl{font-size:13px;color:var(--gray)}
 .s-types{display:flex;flex-wrap:wrap;gap:10px}
