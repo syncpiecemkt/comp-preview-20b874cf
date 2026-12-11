@@ -125,7 +125,7 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 /* ---------- ③ 物件を探す ---------- */
 .search-box{display:grid;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .search-photo{position:relative;overflow:hidden;grid-area:photo;min-height:280px}
-.search-photo svg{position:absolute;inset:0;width:100%;height:100%}
+.search-photo svg,.search-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .search-txt{grid-area:txt;padding:56px}
 .search-txt h2{font-size:34px;font-weight:700;line-height:1.4}
 .search-txt p{margin-top:16px;color:var(--gray);font-size:14.5px}
@@ -174,7 +174,7 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 /* ---------- ⑤ 会社紹介 ---------- */
 .about-grid{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
 .about-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
-.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:88% 50%}
 .about-h{font-size:36px;font-weight:700;line-height:1.55;letter-spacing:.04em;margin-bottom:32px}
 .about-body{padding-top:0}
 .about-body .en{margin-bottom:24px}
