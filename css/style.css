@@ -174,7 +174,7 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 /* ---------- ⑤ 会社紹介 ---------- */
 .about-grid{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
 .about-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
-.about-photo img{width:100%;height:100%;object-fit:cover;object-position:88% 50%}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
 .about-h{font-size:36px;font-weight:700;line-height:1.55;letter-spacing:.04em;margin-bottom:32px}
 .about-body{padding-top:0}
 .about-body .en{margin-bottom:24px}
