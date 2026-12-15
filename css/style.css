@@ -194,16 +194,9 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 .about-photo .ap3{object-position:62% 50%}
 @keyframes apBase{0%{transform:scale(1)}33%{transform:scale(1.08)}100%{transform:scale(1)}}/* 隠れている間に元の大きさへ戻すので、次の周で飛ばない */
 @keyframes apSlide{0%{opacity:0;transform:scale(1)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1.08)}100%{opacity:0;transform:scale(1.08)}}
-/* 写真の左下に、何の写真かを小さく出す */
-.ap-cap{position:absolute;left:16px;bottom:16px;z-index:2;font-size:12px;font-weight:700;letter-spacing:.08em;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);opacity:0}
-.about-photo.on .ap-cap{animation:apSlide 15s linear infinite}
-.about-photo.on .c2{animation-delay:5s}
-.about-photo.on .c3{animation-delay:10s}
 @media (prefers-reduced-motion:reduce){
   .about-photo,.about-photo.on{clip-path:none;transition:none}
   .about-photo img,.about-photo.on img{transform:none;transition:none;animation:none}
-  .about-photo .c1{opacity:1;animation:none}
-  .about-photo.on .ap-cap{animation:none}
 }
 .about-h{font-size:36px;font-weight:700;line-height:1.55;letter-spacing:.04em;margin-bottom:32px}
 .about-body{padding-top:0}
