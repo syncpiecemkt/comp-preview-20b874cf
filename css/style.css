@@ -80,10 +80,14 @@ nav.gnav a:hover,nav.gnav a.on{background:var(--soft)}
 .fv-in{position:relative}
 .fv-photo{position:relative;height:clamp(520px,calc(100vh - 140px),760px);border-radius:var(--r);overflow:hidden;background:var(--soft)}
 .fv-photo svg,.fv-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
-.fv-photo .p1{object-position:50% 35%}
-.fv-photo .p2{opacity:0;animation:fvFade 14s ease-in-out infinite}
-@keyframes fvFade{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.fv-photo .p2{animation:none}}
+/* 12/15：4枚を約6秒ずつ切り替える。p1 は常に下に敷き、p2〜p4 を順に重ねる */
+.fv-photo .p1{object-position:50% 50%}
+.fv-photo .p2,.fv-photo .p3,.fv-photo .p4{opacity:0;animation:fvFade 24s ease-in-out infinite}
+.fv-photo .p2{animation-delay:6s}
+.fv-photo .p3{animation-delay:12s}
+.fv-photo .p4{animation-delay:18s}
+@keyframes fvFade{0%{opacity:0}5%,25%{opacity:1}30%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.fv-photo .p2,.fv-photo .p3,.fv-photo .p4{animation:none}}
 .photo-note{position:absolute;right:20px;top:18px;background:rgba(255,255,255,.85);border-radius:999px;font-size:11px;padding:2px 12px}
 /* 写真の左下を切り欠いて文字を置く */
 .fv-copy{position:absolute;left:0;bottom:0;background:#fff;border-top-right-radius:var(--r);padding:44px 56px 8px 0;max-width:min(760px,64%)}
@@ -460,6 +464,11 @@ footer .btn:hover{background:#fff;color:var(--ink)}
   .sec-head h2,.search-txt h2{font-size:26px}
   .fv{padding:12px 12px 0}
   .fv-photo{height:300px;border-radius:var(--r-s)}
+  /* 狭い画面では左の白い壁が多くなるので、見せたい部分（塔・窓・会議室）に寄せる */
+  .fv-photo .p1{object-position:68% 50%}
+  .fv-photo .p2{object-position:80% 50%}
+  .fv-photo .p3{object-position:70% 50%}
+  .fv-photo .p4{object-position:78% 50%}
   .fv-copy{padding:28px 8px 0}
   .fv h1{font-size:26px}
   .fv .lead{font-size:14px}
