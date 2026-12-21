@@ -326,6 +326,14 @@ footer .btn:hover{background:#fff;color:var(--ink)}
 /* 成約店紹介 個別 */
 .case-head{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
 .case-photo{aspect-ratio:4/3;border-radius:var(--r);background:var(--soft);display:grid;place-items:center;color:#999;font-size:13px;letter-spacing:.1em}
+/* 12/21 成約店の写真（実写真）。個別ページは大きい写真＋小さい写真で切り替え */
+.case .ph,.case-photo{overflow:hidden}
+.case .ph img,.case-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.case-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.case-thumbs button{padding:0;border:0;background:var(--soft);aspect-ratio:4/3;border-radius:var(--r-s);overflow:hidden;cursor:pointer;opacity:.45;transition:opacity .2s}
+.case-thumbs button:hover,.case-thumbs button.on{opacity:1}
+.case-thumbs button:focus-visible{outline:2px solid var(--ink,#111);outline-offset:2px}
+.case-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .case-info .meta{display:flex;gap:6px;flex-wrap:wrap}
 .case-info .meta .i{width:13px;height:13px}
 .case-info h2{font-size:28px;font-weight:700;line-height:1.5;margin-top:14px}
